@@ -1,1 +1,1 @@
-test
+Vertaalt het belang van eindgebruikers naar ideeën en concepten.
