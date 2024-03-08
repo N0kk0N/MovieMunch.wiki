@@ -1,1 +1,2 @@
-test
+Geeft en herkent constructieve feedback, verwerkt feedback en vraagt hulp waar nodig.
+Werkt in teamverband, is bekend met verschillende rollen en disciplines en kan dat proces omzetten naar het vertalen van het eindproduct naar de doelgroep.
