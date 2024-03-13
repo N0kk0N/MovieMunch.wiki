@@ -11,7 +11,7 @@ Deze week heb ik Oriënteren en begrijpen competentie ingezet
 **Introductie van terminal**
 Basis leren van de terminal door specifieke oefeningen te maken commands te leren
 
-** Api Basics**
+**Api Basics**
 Oefeningen maken over api's 
 
 **Specialisatie kiezen (Front-end of Back-end)**
