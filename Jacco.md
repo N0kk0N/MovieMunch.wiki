@@ -9,38 +9,38 @@ Deze week heb ik Oriënteren en begrijpen competentie ingezet
 ## Week 2
 
 **Introductie van terminal**
-Basis leren van de terminal door specifieke oefeningen te maken commands te leren
+* Basis leren van de terminal door specifieke oefeningen te maken commands te leren
 
 **Api Basics**
-Oefeningen maken over api's 
+* Oefeningen maken over api's 
 
 **Specialisatie kiezen (Front-end of Back-end)**
-Gekozen specialisatie: Front-end. Gebaseerd op deze keuze front-end oefeningen maken
+* Gekozen specialisatie: Front-end. Gebaseerd op deze keuze front-end oefeningen maken
 
 **Samenwerken met team**
-Met elkaar overleggen wat ons concept is en welke api's wij hiervoor gaan gebruiken. 
+* Met elkaar overleggen wat ons concept is en welke api's wij hiervoor gaan gebruiken. 
 
 
 
 ## Week 3
 
 **Verder verdiepen in Front-end**
-Animatie oefeningen maken in Javascript
+* Animatie oefeningen maken in Javascript
 
 **Inlog lijst**
-Een eigen inlog lijst aanmaken in vs en hieraan een HTTP post request toevoegen om data op te slaan in de server
+* Een eigen inlog lijst aanmaken in vs en hieraan een HTTP post request toevoegen om data op te slaan in de server
 
 **Groepswerk**
-Verder werken met ons groepje.
+* Verder werken met ons groepje.
 
 
 ## Week 4
 
 **Front-end oefeningen**
-Soorten lijsten maken zoals, drag-n-drop en carousel 
+* Soorten lijsten maken zoals, drag-n-drop en carousel 
 
 **Github aanmaken**
-Met mijn team samen een Github repository aangemaakt
+* Met mijn team samen een Github repository aangemaakt
 
 **Individueel werken in team**
 
