@@ -1,32 +1,22 @@
-# Week 1
-## Les 1
-We zijn begonnen met opwarmen door oefeningen te maken met behulp van een kennisbank.
-* Begrijpen van javascript oefeningen en de kennisbank.
-* elkaar helpen met de opdrachten maken en begrijpen van javascript
+## Week 1
+* We zijn begonnen met opwarmen door oefeningen te maken met behulp van een kennisbank. Hiermee maken we oefeningen over bijvoorbeeld objecten, functies en json bestanden.
+* Een Github klaar gezet met een readme.
 
-## Les 2
-Een Github klaar gezet met een readme.
+Deze week heb ik Oriënteren en begrijpen competentie ingezet
 
-## Les 3
-Meer lezen en begrijpen van de kennisbank
-* Oefeningen over functies, objecten en loops in scrible.
+## Week 2
 
-## Les 4
-Begrijpen van json bestanden en fetch functies doormiddel van de kennisbank bestuderen en oefeningen maken in scrible
+## Week 3
 
-# Week 2
+## Week 4
 
-# Week 3
+## Week 5
 
-# Week 4
+## Week 6
 
-# Week 5
+## Week 7
 
-# Week 6
+## Week 8
 
-# Week 7
-
-# Week 8
-
-# Week 9
+## Week 9
 
