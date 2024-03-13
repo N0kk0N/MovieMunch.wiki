@@ -7,8 +7,12 @@
 Deze week heb ik Oriënteren en begrijpen competentie ingezet
 
 ## Week 2
-### Les 1
-Starten van je eigen server.js via de terminal en openen met postman
+*Introductie van terminal
+Basis leren van api's doormiddel van een server.js live zetten via de terminal en in postman openen.
+
+### Les 2
+* Api Basics
+
 
 ## Week 3
 Wat ik de afgelopen verdiept in de visuele kant van tech. Ik ben hier me in verdiept door zekere front-end oefeningen te maken. Ik vind de front-end kant zelf een stuk leuker, omdat je daar uiteindelijk iets visueels bij krijgt, daardoor vind ik de back-end ook een stuk minder leuk. Ik had ook vrij veel moeite met het begrijpen van api's, waarom ik me hier ook een heel stuk in heb verdiept. Waar ik veel hulp bij nodig ga hebben is met javaScript, dit lukt me wel, maar kost vaak meer moeite.
