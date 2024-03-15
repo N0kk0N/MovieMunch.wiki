@@ -24,7 +24,7 @@
 
 
 ## Week 3
-
+#### Samen ontwerpen en oriënteren en begrijpen
 **Verder verdiepen in Front-end**
 * Animatie oefeningen maken in Javascript
 
@@ -32,7 +32,7 @@
 * Een eigen inlog lijst aanmaken in vs en hieraan een HTTP post request toevoegen om data op te slaan in de server
 
 **Groepswerk**
-* Verder werken met ons groepje.
+* Met de front-enders samen schetsen en begin aan ontwerp gemaakt
 
 
 ## Week 4
