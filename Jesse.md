@@ -90,3 +90,11 @@ Hulpvraag: Hoe werkt het connection gedeelte bij MongoDB?
 
 ### Persoonlijk verslag
 Deze week ben ik meer gaan lezen en leren over verschillende API's, onder andere de film API. Deze hebben wij nodig voor ons project. Ik vind het nog lastig om alles te begrijpen maar ik merk dat het wel steeds beter gaat. Deze week heb ik gewerkt met de film API, het is mij gelukt om afbeeldingen op te halen en ook details over de films. Ik heb samen met Robin er voor gezorgd dat gebruikers hun account kunnen aanmaken en inloggen.
+
+
+## Week 5 - 15-03-2024 - Les 3/4
+
+### Persoonlijk verslag
+Deze week ben ik aan de slag gegaan met het hashen van wachtwoorden door middel van Bcrypt. Verder ben ik ook weer aan de slag gegaan met de movie API. Het is mij en Robin nu gelukt om de filmposters op te halen uit de database en deze te tonen. Deze API en het hashen van wachtwoorden kunnen we beide gebruiken in ons project. Ik heb me niet zo zeer bezig gehouden met vormgeving, omdat ik me vooral heb gefocust op het BackEnd gedeelte.
+
+Hulpvraag: Nvt.
