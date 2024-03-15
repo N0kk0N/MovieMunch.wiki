@@ -39,11 +39,19 @@ Gebruiker koppelen aan een film met daarbij een recept uit het land waar de film
 ## Features
 
 Login & Register
+
 Favorite
+
 Data Overview (grid. / list view
+
 Filteren / sorteren
+
 Show recipes
+
 Detail View
+
 Start form
+
 Profile page
+
 Search bar
