@@ -1,10 +1,11 @@
 ## Week 1
+###Deze week heb ik Oriënteren en begrijpen competentie ingezet
+
 * We zijn begonnen met opwarmen door oefeningen te maken met behulp van een kennisbank. Hiermee maken we oefeningen over bijvoorbeeld objecten, functies en json bestanden.
 
 **Een Repository aangemaakt**
 * Een Github klaar gezet met een readme.
 
-Deze week heb ik Oriënteren en begrijpen competentie ingezet
 
 ## Week 2
 
