@@ -1,13 +1,17 @@
 ## Week 1
-#### Deze week heb ik Oriënteren en begrijpen competentie ingezet
+### Oriënteren en begrijpen
+De eerste week zijn we bezig geweest met simpele javascript oefeningen in scrimba, omdat het een hele tijd is geweest tot de meeste hebben gecodeerd. Deze oefeningen waren in principe wel te doen, maar duurde even tot ik het door had. 
 
+**Warming up**
 * We zijn begonnen met opwarmen door oefeningen te maken met behulp van een kennisbank. Hiermee maken we oefeningen over bijvoorbeeld objecten, functies en json bestanden.
 
 **Een Repository aangemaakt**
-* Een Github klaar gezet met een readme.
+* Een individuele Repository klaar gezet met een readme.
 
 
 ## Week 2
+### Oriënteren en begrijpen
+Deze week kregen we een introductie van de terminal, een programma op je computer waar je met commands opdracht kunt uitvoeren. Dit was interessant om een keer te doen, maar vond het uiteindelijk niet iets voor mij. Wij hebbend deze week ook oefeningen gemaakt over api's wat heel lastig was om te begrijpen, het word wel steeds wat duidelijker. 
 
 **Introductie van terminal**
 * Basis leren van de terminal door specifieke oefeningen te maken commands te leren
@@ -24,7 +28,8 @@
 
 
 ## Week 3
-#### Samen ontwerpen en oriënteren en begrijpen
+### Samen ontwerpen, verbeelden en conceptualiseren
+Deze week heb ik voornamelijk met de andere front-enders het concept gevisualiseerd. Wij lo-fi schetsen gemaakt en hierin 
 **Verder verdiepen in Front-end**
 * Animatie oefeningen maken in Javascript
 
@@ -32,20 +37,25 @@
 * Een eigen inlog lijst aanmaken in vs en hieraan een HTTP post request toevoegen om data op te slaan in de server
 
 **Groepswerk**
-* Met de front-enders samen schetsen en begin aan ontwerp gemaakt
+* Met de front-enders samen schetsen, begin aan ontwerp gemaakt en samen een Github repository aangemaakt
 
 
 ## Week 4
-
+### Samen ontwerpen, oriënteren en begrijpen
 **Front-end oefeningen**
 * Soorten lijsten maken zoals, drag-n-drop en carousel 
 
 **Github aanmaken**
-* Met mijn team samen een Github repository aangemaakt
 
-**Individueel werken in team**
+**Ontwerpen**
+* Samen met de front-enders het ontwerp afgemaakt in figma.
 
 ## Week 5
+### Samen ontwerpen, oriënteren en begrijpen
+In deze week heb ik voornamelijk mijn deel gebouwd in html. Verder heb ik wat moeite gehad met het begrijpen van de github branches en hoe ze werken. Hier hebben mijn teammates mij veel mee geholpen waardoor ik er wel meer van snap, maar het is nog steeds wel lastig om er soepel in te werken. 
+
+**HTML**
+* Een begin maken aan de html van mijn pagina
 
 ## Week 6
 
