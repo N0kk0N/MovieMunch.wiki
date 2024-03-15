@@ -4,3 +4,6 @@
 
 - Repo aangemaakt.
 - Taakverdeling gemaakt.
+
+# Hulpvraag
+Moeten we de resultaten filteren in de frontend of beter in de backend?
