@@ -55,9 +55,14 @@ Deze week heb ik voornamelijk met de andere front-enders het concept gevisualise
 In deze week heb ik voornamelijk mijn deel gebouwd in html. Verder heb ik wat moeite gehad met het begrijpen van de github branches en hoe ze werken. Hier hebben mijn teammates mij veel mee geholpen waardoor ik er wel meer van snap, maar het is nog steeds wel lastig om er soepel in te werken. 
 
 **HTML**
-* Een begin maken aan de html van mijn pagina
+* Een begin maken aan de html van mijn pagina en begrijpen van ejs bestanden
 
 ## Week 6
+### Prototypen en uitwerken
+Ik ben voornamelijk bezig geweest met het verder maken van mijn css en ervoor zorgen dat de structuur van html in orde is. Ik heb daarnaast de swiper.js library kunnen inladen.
+
+**Libraries**
+Het inladen van de swiper.js library 
 
 ## Week 7
 
