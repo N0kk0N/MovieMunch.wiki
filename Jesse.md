@@ -98,3 +98,12 @@ Deze week ben ik meer gaan lezen en leren over verschillende API's, onder andere
 Deze week ben ik aan de slag gegaan met het hashen van wachtwoorden door middel van Bcrypt. Verder ben ik ook weer aan de slag gegaan met de movie API. Het is mij en Robin nu gelukt om de filmposters op te halen uit de database en deze te tonen. Deze API en het hashen van wachtwoorden kunnen we beide gebruiken in ons project. Ik heb me niet zo zeer bezig gehouden met vormgeving, omdat ik me vooral heb gefocust op het BackEnd gedeelte.
 
 Hulpvraag: Nvt.
+
+
+## Week 6 - 22-03-2024 - Les 3/4
+
+### Persoonlijk verslag
+Deze week ben ik aan de slag gegaan met de food API. Het is me gelukt om recepten op te halen uit de API uit een bepaald land. Ik ga er nu aan werken zodat de API samenwerkt met de movie API, zodat je een passend recept bij de film krijgt. Daarnaast heb ik ook gewerkt aan het versturen van verschillende arrays naar het favourites.ejs bestand. Verder ben ik bezig met het veranderen van de genre id's naar uitgetypte woorden zodat dit werkt op de overview pagina. We hebben deze week ook weer veel gewerkt met Github en dan met name het aanmaken van issues.
+
+
+Hulpvraag: Hoe zorg ik er voor dat de nummers van het genre ID worden vervangen door volledig uitgetypte woorden?
