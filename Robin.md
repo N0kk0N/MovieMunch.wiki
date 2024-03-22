@@ -53,3 +53,7 @@ We helpen elkaar en zorgen ervoor dat het beste eindresultaat wordt gerealiseerd
 ## Week 5
 ### reflectie & feedback moment
 Deze week heb ik mij verdiept in een betere en duidelijkere page routing, om schaalbaarheid te verbeteren. Daarnaast heb ik een handige schematische weergave gemaakt van onze website. Voor de rest heb ik gewerkt aan XSS beveiliging en ook aan de TMDB API. We hebben nog eens terug gekeken in ons server.js bestand en hebben ons kritisch opgesteld tegenover de code. Samen met Jesse hebben wij een duidelijkere routing structuur gemaakt. Ook hebben wij weer nauw samen gewerkt in Github en met onze andere backender, Jesse.
+
+## Week 6
+### reflectie & feedback moment
+Ik heb deze week heel veel tijd gestoken in het leren en programmeren van multer om profielfoto's toe te voegen aan de webapp. Wij denken dat het personaliseren van de website, aan de hand van de profielfoto's een groot succes zal zijn voor onze doelgroep. Er zit tot dusver veel tijd in om dit proces soepel en eenvoudig te laten verlopen. Daarnaast heb ik samen met Jesse, de andere backender gewerkt aan het doorgeven van data aan de frontend, maar ook helpen we elkaar met kleinere problemen. Ik heb mijn best gedaan om iedereen te betrekken bij het project.
