@@ -6,7 +6,14 @@ De eerste week zijn we bezig geweest met simpele javascript oefeningen in scrimb
 * We zijn begonnen met opwarmen door oefeningen te maken met behulp van een kennisbank. Hiermee maken we oefeningen over bijvoorbeeld objecten, functies en json bestanden.
 
 **Een Repository aangemaakt**
-* Een individuele Repository klaar gezet met een readme.
+* Een individuele Repository klaar gezet met een readme. In deze readme komen de volgende onderdelen:
+> * Samenvatting project
+> * ToC
+> * Handleiding
+> * Contributors
+> * Versions
+> * Libraries
+> * License
 
 
 ## Week 2
