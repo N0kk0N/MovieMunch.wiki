@@ -6,8 +6,7 @@ Gebruiker koppelen aan een film met daarbij een recept uit het land waar de film
 
 ## API’s
 
-- [https://www.omdbapi.com/](https://www.themoviedb.org) (Films)
-- [https://www.themealdb.com/](https://www.themealdb.com/) (Recepten)
+- [https://www.themoviedb.org/](https://www.themoviedb.org/) (Films)
 - https://spoonacular.com/food-api (Recepten)
 
 ## Job Stories
