@@ -49,6 +49,8 @@ Deze week heb ik voornamelijk met de andere front-enders het concept gevisualise
 
 ## Week 4
 ### Samen ontwerpen, oriënteren en begrijpen
+Ik heb veel JavaScript oefeningen gemaakt in codepen.io waar we libraries moesten inladen met "import". Dit was in het begin heel lastig te begrijpen omdat er veel stukken inzaten die ik niet begreep. Na het een paar bestuderen en zelf uitproberen kreeg ik het wel onder de knie. 
+
 **Front-end oefeningen**
 * Soorten lijsten maken zoals, drag-n-drop en carousel 
 
@@ -62,7 +64,7 @@ Deze week heb ik voornamelijk met de andere front-enders het concept gevisualise
 In deze week heb ik voornamelijk mijn deel gebouwd in html. Verder heb ik wat moeite gehad met het begrijpen van de github branches en hoe ze werken. Hier hebben mijn teammates mij veel mee geholpen waardoor ik er wel meer van snap, maar het is nog steeds wel lastig om er soepel in te werken. 
 
 **HTML**
-* Een begin maken aan de html van mijn pagina en begrijpen van ejs bestanden
+* Een begin maken aan de html van mijn pagina en begrijpen van ejs bestanden. De ejs bestanden was nieuw voor mij en ik had geen wat er anders aan was. Na veel vragen stellen werd het wel al duidelijker.
 
 ## Week 6
 ### Prototypen en uitwerken
