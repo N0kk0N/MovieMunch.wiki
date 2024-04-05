@@ -36,7 +36,8 @@ Deze week kregen we een introductie van de terminal, een programma op je compute
 
 ## Week 3
 ### Samen ontwerpen, verbeelden en conceptualiseren
-Deze week heb ik voornamelijk met de andere front-enders het concept gevisualiseerd. Wij lo-fi schetsen gemaakt en hierin 
+Deze week heb ik voornamelijk met de andere front-enders het concept gevisualiseerd. Wij hebben lo-fi schetsen gemaakt en een begin gemaakt aan het visualiseren van element in onze site.
+
 **Verder verdiepen in Front-end**
 * Animatie oefeningen maken in Javascript
 
@@ -57,7 +58,7 @@ Ik heb veel JavaScript oefeningen gemaakt in codepen.io waar we libraries moeste
 **Github aanmaken**
 
 **Ontwerpen**
-* Samen met de front-enders het ontwerp afgemaakt in figma.
+* Samen met de front-enders het ontwerp afgemaakt in Figma.
 
 ## Week 5
 ### Samen ontwerpen, oriënteren en begrijpen
