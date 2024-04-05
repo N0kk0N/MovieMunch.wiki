@@ -75,8 +75,5 @@ Ik ben voornamelijk bezig geweest met het verder maken van mijn css en ervoor zo
 Het inladen van de swiper.js library 
 
 ## Week 7
-
-## Week 8
-
-## Week 9
-
+### Prototypen en uitwerken, Evalueren
+Ik heb deze week veel delen van website af kunnen maken en ik ben bezig geweest met maken van de meeste animaties. Daarnaast heb ik en beetje gekeken naar de responsiveness van de site en of de pagina's goed mee bewegen. 
