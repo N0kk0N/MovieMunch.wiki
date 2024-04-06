@@ -72,7 +72,7 @@ In deze week heb ik voornamelijk mijn deel gebouwd in html. Verder heb ik wat mo
 Ik ben voornamelijk bezig geweest met het verder maken van mijn css en ervoor zorgen dat de structuur van html in orde is. Ik heb daarnaast de swiper.js library kunnen inladen.
 
 **Libraries**
-Het inladen van de swiper.js library. Ik had eerst de import methode gebruikt om de library in te laden, maar dat werkte niet helemaal omdat ik ze had ingeladen via npm install wat bedoeld is voor een node omgeving en niet een browser omgeving. Daarnaast was de styling ook moeilijk te begrijpen, omdat 
+Het inladen van de swiper.js library. Ik had eerst de import methode gebruikt om de library in te laden, maar dat werkte niet helemaal omdat ik ze had ingeladen via npm install wat bedoeld is voor een node omgeving en niet een browser omgeving. Daarnaast had ik ook veel moeite met de styling van de swiper. Alle css komt bij elkaar en mijn teamgenoten gebruiken ook een swiper librarie, waardoor ik moest opletten met het benoemen van mijn classes.
 
 ## Week 7
 ### Prototypen en uitwerken, Evalueren
