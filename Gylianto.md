@@ -74,10 +74,6 @@ Ik ben me gaan verdiepen hoe ik api data (json data) kan gebruiken in mijn html 
 
 ## Evalueren
 
-1. Evalueert met belanghebbenden of het prototype beantwoordt aan randvoorwaarden.
-2. Is kritisch op eigen werk met als doel te verbeteren en zoekt actief naar feedback.
-3. Is bekend met evaluatiemethoden en -technieken en zet deze in overleg in om een ontwerp te verfijnen en valideren.
-
 Gylianto (week 4):
 We hebben deze week opnieuw gekeken naar ons design en hebben geconstateerd dat er veranderingen gemaakt moeten worden.
 Er miste wat op het vlak van ui en dat heb ik aangepast. Ook was ik niet helemaal tevreden met mijn design dus heb ik een iteratie op mijn
@@ -85,23 +81,14 @@ vorige design gemaakt.
 
 ## Oriënteren en begrijpen
 
-1. Kiest en verantwoordt passende technische oplossingen bij het ontwerpprobleem
-
 ## Prototypen en uitwerken
-
-1. Maakt passende prototypes als onderdeel van het iteratief ontwerpproces
-2. Combineert onderbouwd principes, conventies en best-practices op het gebied van vormgeving, interactie en techniek om een ontwerp uit te werken
 
 Gylianto (week 4): Ik heb het design van de homepage afgemaakt. Zelf vond ik mijn eerste design niet optimaal dus heb ik wat inspiratie gezocht en heb ik een iteratie gemaakt op mijn design.
 
 ## Samen ontwerpen
 
-Geeft en herkent constructieve feedback, verwerkt feedback en vraagt hulp waar nodig. Werkt in teamverband, is bekend met verschillende rollen en disciplines en kan dat proces omzetten naar het vertalen van het eindproduct naar de doelgroep.
-
 Gylianto (week 4): Ik heb samen met tolga gekeken naar mijn design en hij gaf aan dat we misschien andere kleuren konden gebruiken. ik heb gezocht naar verschillende kleur paletten en ben uiteindelijk op een improved iteratie uitgekomen.
 
 ## Verbeelden en conceptualiseren
-
-Vertaalt het belang van eindgebruikers naar ideeën en concepten.
 
 Gylianto (week 4): In al mijn designs en werk wat ik deze week gemaakt heb, heb ik eerst gekeken naar onze requirement list. Waarom ik dit heb gedaan is omdat ik dan later niet het probleem krijg dat ik een belangrijke functie mis.
