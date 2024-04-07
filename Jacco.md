@@ -45,7 +45,7 @@ Deze week heb ik voornamelijk met de andere front-enders het concept gevisualise
 * Een eigen inlog lijst aanmaken in vs en hieraan een HTTP post request toevoegen om data op te slaan in de server
 
 **Groepswerk**
-* Met de front-enders samen schetsen, begin aan ontwerp gemaakt en samen een Github repository aangemaakt
+* Met de front-enders samen schetsen, begin aan ontwerp gemaakt en samen een Github repository aangemaakt. Daarnaast hebben we het werk onderling verdeelt, ik doe de Detail pagina en login.
 
 
 ## Week 4
@@ -58,7 +58,7 @@ Ik heb veel JavaScript oefeningen gemaakt in codepen.io waar we libraries moeste
 **Github aanmaken**
 
 **Ontwerpen**
-* Samen met de front-enders het ontwerp afgemaakt in Figma.
+* Samen met de front-enders hebben we de laatste veranderingen gemaakt aan het ontwerp.
 
 ## Week 5
 ### Samen ontwerpen, oriënteren en begrijpen
@@ -79,3 +79,4 @@ Het inladen van de swiper.js library. Ik had eerst de import methode gebruikt om
 Ik heb deze week de meeste animaties gemaakt op een van de pagina's van de site en ik ben daarna begonnen met het stylen van de login pagina. Omdat deze pagina heel makkelijk te maken was heb ik eerst de andere pagina gemaakt om ervoor te zorgen dat ik genoeg tijd had om al het moeilijke in elkaar te zetten. Ik had op het laatst nog problemen met het maken van de food api. 
 
 **Food Api**
+Ik heb op het laatste moment geprobeerd de food api te stylen, ik kreeg alleen een probleem toen de api was toegevoegd. De site gaf een reference error als ik hem probeerde te laden, waardoor ik niet echt verder kon en geen styling daaraan kon toevoegen. 
