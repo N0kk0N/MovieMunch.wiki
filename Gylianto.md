@@ -92,3 +92,15 @@ Gylianto (week 4): Ik heb samen met tolga gekeken naar mijn design en hij gaf aa
 ## Verbeelden en conceptualiseren
 
 Gylianto (week 4): In al mijn designs en werk wat ik deze week gemaakt heb, heb ik eerst gekeken naar onze requirement list. Waarom ik dit heb gedaan is omdat ik dan later niet het probleem krijg dat ik een belangrijke functie mis.
+
+## Week 5 - 15-03-2024
+## Persoonlijke verslag
+
+De week heb ik gewerkt aan het coderen van mijn pagina's. Ik ben blij dat ik nu eindelijk mag coderen aangezien dat mijn passie is. Ik heb een image slider gemaakt voor mijn overview pagina door middel van gsap. Ik wou al erg lang werken met gsap dus heb ik mijn kans gepakt en benut. De image slider is gemaakt en de het aantal sliders wordt getoond aan de hand van de opgevraagde film array. Dus het aantal slides is ook nog eens dynamisch.
+
+## Week 6 - 22-03-2024
+## Persoonlijke verslag
+
+Ik heb gewerkt aan mijn search pagina en see all pagina. Met de search pagina moet de user een gefilterde lijst kunnen zien gebaseerd op de zoekfunctie. Dit is me gelukt met behulp van Robin en Jesse die de backend hebben geschreven om mijn search bar werkend te maken. Ik ben blij dat dit gelukt is en ik heb vervolgens de pagina gestijld met de zoekresultaten.
+
+Ook heb ik aan de see all page gewerkt. Hierbij heb ik de functie toegevoegd dat je in het ejs bestand de getoonde film lijsten gefilterd zijn op genre. Zo heb je een film lijst met comedy films en een lijst met actie films etc.
