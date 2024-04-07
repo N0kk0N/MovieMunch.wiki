@@ -86,4 +86,10 @@ In het begin waren wij los van elkaar een design gaan maken met het zelfde kleur
 
 ## Week 5 - 11-03-2024 - Les 1/4
 
-Deze week was een drukke week, het design hebben we afgemaakt op maandag. En daarna ben ik begonnen met de favourites page coderen. En vrijdag zijn wij druk bezig geweest met alle pull requests. 
+Deze week was een drukke week, het design hebben we afgemaakt op maandag. En daarna ben ik begonnen met de favourites page coderen. En vrijdag zijn wij druk bezig geweest met alle pull requests.
+
+## Week 6 - 22-03-2024 
+
+Deze week ben ik voornamelijk bezig geweest met de signup pagina. Ik moest hier een html css & javascript voor gaan schrijven om het netjes te maken voor onze gebruikers. Zodat ze de stapjes kunnen volgen en gemakkelijk een account kunnen aanmaken gelijk met preferenties ingesteld. 
+
+Ook ben ik bezig geweest met een extra functie te schrijven voor de favourites cards die ik met SwiperJS had geschreven voor de de movies. Ik heb een functie geschreven die doormiddel van double tap een overlay zal tonen waarmee je dus of op detailpagina kunt klikken of op verwijderen favourite movie. 
